@@ -1,0 +1,152 @@
+:root {
+    --deep:#6b2737;
+    --soft:#d4a5a5;
+    --cream:#f5f0e8;
+    --dark:#3a3335;
+    }
+    
+    body{
+    margin:0;
+    font-family:Montserrat;
+    background:linear-gradient(#1a1416,#2d1f24,#3a2730);
+    color:var(--cream);
+    }
+    
+    .container{
+    max-width:900px;
+    margin:auto;
+    padding:40px;
+    }
+    
+    .hero{text-align:center;margin-bottom:60px}
+    
+    .hero h1{
+    font-family:"Cormorant Garamond";
+    font-size:3.5em;
+    font-weight:300;
+    }
+    
+    .subtitle{
+    color:var(--soft);
+    letter-spacing:3px;
+    }
+    
+    .opening-line{
+    margin-top:20px;
+    font-style:italic;
+    color:#bfa6a6;
+    }
+    
+    .section{
+    background:#2d1f24;
+    padding:40px;
+    margin-bottom:40px;
+    }
+    
+    .section-header{
+    font-family:"Cormorant Garamond";
+    color:var(--soft);
+    font-size:2em;
+    margin-bottom:20px;
+    }
+    
+    .letter-body{
+    font-family:"Cormorant Garamond";
+    font-size:1.2em;
+    line-height:1.8;
+    }
+    
+    .signature{
+    text-align:right;
+    margin-top:20px;
+    font-style:italic;
+    color:var(--soft);
+    }
+    
+    .thought{
+    display:none;
+    text-align:center;
+    font-size:1.4em;
+    font-family:"Cormorant Garamond";
+    }
+    
+    .thought.active{display:block;}
+    
+    .carousel-controls{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-top:20px;
+    }
+    
+    .carousel-dot{
+    width:12px;
+    height:12px;
+    background:#777;
+    border-radius:50%;
+    cursor:pointer;
+    }
+    
+    .carousel-dot.active{
+    background:var(--soft);
+    width:35px;
+    border-radius:8px;
+    }
+    
+    .affirmation-display{
+    text-align:center;
+    font-size:1.5em;
+    margin-bottom:20px;
+    font-family:"Cormorant Garamond";
+    }
+    
+    .btn{
+    padding:12px 30px;
+    border:1px solid var(--soft);
+    background:none;
+    color:var(--soft);
+    cursor:pointer;
+    }
+    
+    .gesture-section{
+    text-align:center;
+    margin-top:50px;
+    }
+    
+    .gesture-btn{
+    margin:10px;
+    padding:15px 30px;
+    background:var(--deep);
+    color:white;
+    border:none;
+    cursor:pointer;
+    }
+    
+    .modal{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.8);
+    justify-content:center;
+    align-items:center;
+    }
+    
+    .modal.show{display:flex;}
+    
+    .modal-content{
+    background:#2d1f24;
+    padding:40px;
+    max-width:500px;
+    }
+    
+    .modal-close{
+    float:right;
+    font-size:25px;
+    background:none;
+    border:none;
+    color:white;
+    cursor:pointer;
+    }
